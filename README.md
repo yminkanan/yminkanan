@@ -6,7 +6,7 @@ diploma in electronic engineering (computer) @ politeknik kota kinabalu<br>
 - learning python, git and software design
 
  currently working on
-- a portable laptop inspection and trade-in valuation system.
+- developing a laptop assessment and valuation tool as part of my internship.
 - improving my programming fundamentals.
 
 ### connect!
