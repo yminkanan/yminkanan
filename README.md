@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**yminkanan/yminkanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+diploma in electronic engineering (computer) @ politeknik kota kinabalu<br>
 
-Here are some ideas to get you started:
+ about me
+- currently interning as a computer technican
+- learning python, git and software design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ currently working on
+- a portable laptop inspection and trade-in valuation system.
+- improving my programming fundamentals.
+
+### connect!
+
+[![linkedin](./linkedin.svg)](https://www.linkedin.com/in/yminkanan/)
